@@ -91,7 +91,7 @@ func Load(envPath string) (*Config, error) {
 	}
 
 	// Устанавливаем дефолты для обязательных полей
-	viper.SetDefault("APP_NAME", "shopstream")
+	viper.SetDefault("APP_NAME", "shortlink")
 	viper.SetDefault("APP_ENV", "development")
 	viper.SetDefault("APP_VERSION", "1.0.0")
 	viper.SetDefault("HTTP_PORT", "8081")
